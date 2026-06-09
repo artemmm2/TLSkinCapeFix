@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "tlskincapefix",
+  "version": "2.1",
+  "name": "TLSkinCapeFix",
+  "description": "Small compatibility patch for TL Skin Cape empty skin list crash.",
+  "authors": ["artem_197024"],
+  "environment": "client",
+  "license": "GPL-3.0-only",
+  "icon": "assets/tlauncher/icon.png",
+  "entrypoints": {
+    "client": [
+      "com.artem.tlskincapefix.TLSkinCapeFixClient"
+    ]
+  },
+  "mixins": [
+    "tlskincapefix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.6",
+    "fabric-api": "*",
+    "java": ">=16",
+    "minecraft": ">=1.21.4",
+    "tlskincape": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "parent": "tlskincape"
+    }
+  }
+}

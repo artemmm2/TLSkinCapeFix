@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.artem.tlskincapefix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerSkinManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
